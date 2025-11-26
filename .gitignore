@@ -1,0 +1,28 @@
+# Java / build
+bin/
+build/
+out/
+target/
+*.class
+
+# Eclipse
+/.metadata/
+/.project
+.classpath
+.settings/
+*.launch
+
+# IntelliJ
+/.idea/
+/*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs, caches
+*.log
+*.tmp
+
+# other
+*.swp

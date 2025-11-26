@@ -1,0 +1,14 @@
+charAt() : returns the character at a specific index of a string.
+
+trim() : removes spaces from the beginning and the end of a string.\
+
+toCharArray() : converts a String -> char[] array.
+
+indexOf(ch): Checks whether the character ch already exists in the string.
+
+
+
+numToWord
+numToRoman
+hashSet add, remove,
+linkedList reverse.
