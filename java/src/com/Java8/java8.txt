@@ -1,0 +1,13 @@
+JAVA 8 FEATURES:
+
+->	default methods in interface 
+->	static methods in interface
+->	functional interfaces
+->	lambda expressions
+->	method reference and constructor reference
+->	streamAPI
+->	data and time
+
+
+Java is OOP features. and in Java 8 they added functional programming features.
+Java remains an OOP language, but Java 8 introduced functional programming paradigms to reduce boilerplate code and make Java more expressive. It did this without breaking backward compatibility.
